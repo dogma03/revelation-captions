@@ -1,0 +1,23 @@
+{
+  "api": 1,
+  "id": "captions",
+  "title": [
+    "Субтитры",
+    "Live captions"
+  ],
+  "summary": [
+    "Локальные субтитры и перевод потока приложения. Модели отдельно.",
+    "Local transcription and translation for an app. Models are optional downloads."
+  ],
+  "requires": [
+    "services"
+  ],
+  "entry": "CaptionsModule",
+  "binaries": [],
+  "shared": [],
+  "copies": {},
+  "packages": [
+    "pipewire-audio",
+    "uv"
+  ]
+}
