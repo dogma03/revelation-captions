@@ -57,11 +57,7 @@ QtObject {
         if (blocked) return
         if (active) stop()
         else if (lastKey) start(lastKey, WidgetPrefs.captionLanguage, WidgetPrefs.captionTarget)
-        else {
-            const app = DesktopEntries.byId("kiroshi-control")
-            const command = app?.command?.length ? Array.from(app.command) : ["kiroshi-control"]
-            Quickshell.execDetached(command.concat(["--section","captions"]))
-        }
+        else Ui.openSettings("captions")
     }
     function request(action) {
         if (action === "stop") stop()

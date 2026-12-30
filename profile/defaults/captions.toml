@@ -1,0 +1,6 @@
+# Субтитры. Запуск захвата звука выполняется отдельно.
+language = "auto"               # auto, en, ru, de, es, fr, it, pt, uk, pl, tr, ja, ko, zh, ar, hi, nl, cs, sv, fi
+target = "ru"                   # ru, en, original
+position = "hud"                # top, bottom, hud
+size = 24                       # 16, 20, 24, 28, 34
+output = ""                     # Имя экрана или автоматически
